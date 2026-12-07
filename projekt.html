@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projekt – Alan Turing Portfolio</title>
+  <meta name="description" content="Utforska Alan Turings historiska projekt som Turingmaskinen och Enigma-avkodaren.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="page-header">
+    <nav class="site-nav" aria-label="Huvudmeny">
+      <a href="index.html" class="site-nav__link">Om mig</a>
+      <a href="kompetenser.html" class="site-nav__link">Kompetenser</a>
+      <a href="projekt.html" class="site-nav__link" aria-current="page">Projekt</a>
+      <a href="utbildning.html" class="site-nav__link">Utbildning</a>
+      <a href="ai.html" class="site-nav__link">AI &amp; Etik</a>
+      <a href="kontakt.html" class="site-nav__link">Kontakt</a>
+    </nav>
+    <h1 class="page-header__title">Mina projekt</h1>
+  </header>
+
+  <main>
+    <article class="project-card project-card--featured">
+      <h2 class="project-card__heading">Turingmaskinen</h2>
+      <p class="project-card__description">En matematisk modell av en universell beräkningsmaskin som lade grunden till all mjukvaruutveckling.</p>
+
+      <button type="button" class="action-button"
+              data-js-action="explain-model"
+              data-concept="turing-machine">
+        Visa hur den fungerar
+      </button>
+      <p class="project-card__feedback" data-js-target="machine-explanation" aria-live="polite"></p>
+    </article>
+
+    <article class="project-card">
+      <h2 class="project-card__heading">The Bombe (Enigma-avkodaren)</h2>
+      <p class="project-card__description">En elektromekanisk maskin som användes för att läsa krypterade meddelanden under andra världskriget.</p>
+
+      <button type="button" class="action-button"
+              data-js-action="show-stats"
+              data-machine="bombe">
+        Visa avkodningsstatistik
+      </button>
+      <p class="project-card__feedback" data-js-target="stats-output" aria-live="polite"></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Alan Turing Portfolio</p>
+  </footer>
+</body>
+</html>
